@@ -51,4 +51,6 @@ logs/
 ._*
 
 # Visual Studio Code
-.vscode/
+.vscode/.local_key
+
+.local_key
