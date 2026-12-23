@@ -1,0 +1,54 @@
+# ==========================================
+# MASSIMALUCE - TUYA
+# ==========================================
+
+# Ambienti virtuali Python
+venv/
+.venv/
+env/
+
+# Cache Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Credenziali e configurazioni private
+.env
+.env.*
+!.env.example
+secrets/
+config_private.py
+credentials.json
+config.json
+
+# Informazioni riservate Tuya
+snapshot.json
+devices.json
+tinytuya.json
+tuya-local-key/
+tuya-raw.json
+
+# Chiavi e certificati privati
+*.key
+*.pem
+
+# Log
+*.log
+logs/
+
+# Database locali e backup
+*.db
+*.sqlite
+*.sql.gz
+*.dump
+
+# File temporanei
+*.tmp
+*.bak
+
+# macOS
+.DS_Store
+._*
+
+# Visual Studio Code
+.vscode/
